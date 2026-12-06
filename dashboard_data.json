@@ -10,7 +10,7 @@
       "date": "Wed, 25 Nov 2026 22:36:45 +0000",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-05T16:16:12.894294"
+      "fetched_at": "2026-12-06T16:16:59.187987"
     },
     {
       "id": "https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/",
@@ -22,7 +22,7 @@
       "date": "Wed, 25 Nov 2026 18:22:38 +0000",
       "signal_type": "capital_deployment",
       "relevance_score": 8.0,
-      "fetched_at": "2026-12-05T16:16:12.894297"
+      "fetched_at": "2026-12-06T16:16:59.187992"
     },
     {
       "id": "https://www.utilitydive.com/news/dc-council-passes-sweeping-energy-utility-reform-legislation/876161/",
@@ -34,7 +34,7 @@
       "date": "Wed, 02 Dec 2026 12:17:32 -0500",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-05T16:16:12.894242"
+      "fetched_at": "2026-12-06T16:16:59.187941"
     },
     {
       "id": "https://www.utilitydive.com/news/permitting-bill-heads-to-trumps-desk-as-democrats-eye-additional-reforms/876143/",
@@ -46,7 +46,7 @@
       "date": "Wed, 02 Dec 2026 10:46:32 -0500",
       "signal_type": "regulatory",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-05T16:16:12.894246"
+      "fetched_at": "2026-12-06T16:16:59.187945"
     },
     {
       "id": "https://www.utilitydive.com/news/constellation-nrg-vistra-hedging-load-management-affordability/876131/",
@@ -58,7 +58,7 @@
       "date": "Wed, 02 Dec 2026 10:13:51 -0500",
       "signal_type": "supply_shock",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-05T16:16:12.894264"
+      "fetched_at": "2026-12-06T16:16:59.187949"
     },
     {
       "id": "https://www.utilitydive.com/news/ontario-to-stand-up-canadas-first-multi-utility-flexibility-market/876129/",
@@ -70,7 +70,7 @@
       "date": "Wed, 02 Dec 2026 10:05:31 -0500",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-05T16:16:12.894268"
+      "fetched_at": "2026-12-06T16:16:59.187954"
     },
     {
       "id": "https://arstechnica.com/space/2026/11/half-of-nasas-aging-mars-fleet-knocked-offline-by-technical-issues/",
@@ -82,19 +82,7 @@
       "date": "Tue, 24 Nov 2026 22:50:11 +0000",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-05T16:16:12.894300"
-    },
-    {
-      "id": "https://arstechnica.com/space/2026/11/amazon-surges-launches-with-rival-spacex-after-ula-fails-to-deliver/",
-      "title": "Amazon discovers Falcon 9 and Ariane 6 can deliver when nobody else can",
-      "source": "Space - Ars Technica",
-      "url": "https://arstechnica.com/space/2026/11/amazon-surges-launches-with-rival-spacex-after-ula-fails-to-deliver/",
-      "sector": "space",
-      "summary": "Amazon has hundreds of satellites in storage waiting for rides to space.",
-      "date": "Tue, 24 Nov 2026 18:30:36 +0000",
-      "signal_type": "news",
-      "relevance_score": 5.0,
-      "fetched_at": "2026-12-05T16:16:12.894304"
+      "fetched_at": "2026-12-06T16:16:59.187996"
     },
     {
       "id": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
@@ -106,7 +94,7 @@
       "date": "Tue, 01 Dec 2026 21:21:33 +0000",
       "signal_type": "technical",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-05T16:16:12.894291"
+      "fetched_at": "2026-12-06T16:16:59.187983"
     },
     {
       "id": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/",
@@ -118,19 +106,7 @@
       "date": "Tue, 01 Dec 2026 15:47:48 +0000",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-05T16:16:12.894313"
-    },
-    {
-      "id": "https://www.utilitydive.com/news/seia-ups-5-year-us-energy-storage-forecast-amid-industry-tailwinds/876038/",
-      "title": "SEIA ups 5-year US energy storage forecast amid industry tailwinds",
-      "source": "Utility Dive - Latest News",
-      "url": "https://www.utilitydive.com/news/seia-ups-5-year-us-energy-storage-forecast-amid-industry-tailwinds/876038/",
-      "sector": "energy-storage",
-      "summary": "<p>Eleven states have already exceeded annual storage deployment records, according to the trade group&rsquo;s latest report. A separate market outlook hints at higher pricing in 2027, however.</p>",
-      "date": "Tue, 01 Dec 2026 13:30:34 -0500",
-      "signal_type": "news",
-      "relevance_score": 6.0,
-      "fetched_at": "2026-12-05T16:16:12.894272"
+      "fetched_at": "2026-12-06T16:16:59.188012"
     },
     {
       "id": "https://spaceflightnow.com/2026/11/26/fcc-green-lights-spacexs-plan-to-launch-1-million-starmind-data-center-satellites/",
@@ -142,7 +118,7 @@
       "date": "Thu, 26 Nov 2026 01:27:58 +0000",
       "signal_type": "capital_deployment",
       "relevance_score": 8.0,
-      "fetched_at": "2026-12-05T16:16:12.894332"
+      "fetched_at": "2026-12-06T16:16:59.188035"
     },
     {
       "id": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/",
@@ -154,7 +130,7 @@
       "date": "Thu, 03 Dec 2026 20:22:32 +0000",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-05T16:16:12.894282"
+      "fetched_at": "2026-12-06T16:16:59.187971"
     },
     {
       "id": "https://www.energy-storage.news/us-roundup-enphase-franklinwh-vpps-evos-domestic-content-midsize-bess-and-ormats-us340-million-acquisition/",
@@ -166,7 +142,7 @@
       "date": "Thu, 03 Dec 2026 15:35:06 +0000",
       "signal_type": "capital_deployment",
       "relevance_score": 8.0,
-      "fetched_at": "2026-12-05T16:16:12.894194"
+      "fetched_at": "2026-12-06T16:16:59.187878"
     },
     {
       "id": "https://www.energy-storage.news/us-startup-group14-positions-silicon-carbon-composite-anodes-for-ai-data-centre-stationary-bess-applications/",
@@ -178,7 +154,7 @@
       "date": "Thu, 03 Dec 2026 14:48:09 +0000",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-05T16:16:12.894198"
+      "fetched_at": "2026-12-06T16:16:59.187883"
     },
     {
       "id": "https://www.utilitydive.com/news/what-the-permitting-reform-bill-could-do-for-renewable-energy/876312/",
@@ -190,7 +166,7 @@
       "date": "Thu, 03 Dec 2026 12:58:59 -0500",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-05T16:16:12.894228"
+      "fetched_at": "2026-12-06T16:16:59.187922"
     },
     {
       "id": "https://www.energy-storage.news/verse-claims-industry-first-as-nvidia-grid-signal-triggers-dispatch-of-battery-storage-for-ai-data-centre-application/",
@@ -202,7 +178,7 @@
       "date": "Thu, 03 Dec 2026 11:45:32 +0000",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-05T16:16:12.894212"
+      "fetched_at": "2026-12-06T16:16:59.187901"
     },
     {
       "id": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
@@ -214,7 +190,7 @@
       "date": "Thu, 03 Dec 2026 10:31:08 +0000",
       "signal_type": "technical",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-05T16:16:12.894285"
+      "fetched_at": "2026-12-06T16:16:59.187975"
     },
     {
       "id": "https://www.utilitydive.com/news/ge-vernova-smr-nuclear-constellation-vistra/876154/",
@@ -226,7 +202,7 @@
       "date": "Thu, 03 Dec 2026 10:29:19 -0500",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-05T16:16:12.894231"
+      "fetched_at": "2026-12-06T16:16:59.187926"
     },
     {
       "id": "https://www.energy-storage.news/dnv-bess-industry-evolution-makes-technical-due-diligence-more-important-than-ever/",
@@ -238,7 +214,7 @@
       "date": "Thu, 03 Dec 2026 09:52:00 +0000",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-05T16:16:12.894217"
+      "fetched_at": "2026-12-06T16:16:59.187907"
     },
     {
       "id": "https://www.utilitydive.com/news/iso-ne-capacity-market-reforms-power-plants/876254/",
@@ -250,7 +226,7 @@
       "date": "Thu, 03 Dec 2026 09:16:51 -0500",
       "signal_type": "capital_deployment",
       "relevance_score": 7.0,
-      "fetched_at": "2026-12-05T16:16:12.894236"
+      "fetched_at": "2026-12-06T16:16:59.187931"
     },
     {
       "id": "https://www.utilitydive.com/news/not-every-planned-data-center-reliable-infrastructure-investment-nextera/875467/",
@@ -262,7 +238,7 @@
       "date": "Thu, 03 Dec 2026 08:50:29 -0500",
       "signal_type": "capital_deployment",
       "relevance_score": 7.0,
-      "fetched_at": "2026-12-05T16:16:12.894239"
+      "fetched_at": "2026-12-06T16:16:59.187936"
     },
     {
       "id": "https://www.energy-storage.news/video-choosing-and-negotiating-with-your-bess-optimiser/",
@@ -274,7 +250,7 @@
       "date": "Thu, 03 Dec 2026 07:48:51 +0000",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-05T16:16:12.894221"
+      "fetched_at": "2026-12-06T16:16:59.187912"
     },
     {
       "id": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
@@ -286,7 +262,7 @@
       "date": "Thu, 03 Dec 2026 00:54:35 +0000",
       "signal_type": "technical",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-05T16:16:12.894288"
+      "fetched_at": "2026-12-06T16:16:59.187979"
     },
     {
       "id": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
@@ -298,7 +274,7 @@
       "date": "Sat, 28 Nov 2026 19:17:04 +0000",
       "signal_type": "technical",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-05T16:16:12.894316"
+      "fetched_at": "2026-12-06T16:16:59.188016"
     },
     {
       "id": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
@@ -310,7 +286,7 @@
       "date": "Sat, 28 Nov 2026 14:05:09 +0000",
       "signal_type": "technical",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-05T16:16:12.894325"
+      "fetched_at": "2026-12-06T16:16:59.188026"
     },
     {
       "id": "https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/",
@@ -322,7 +298,31 @@
       "date": "Sat, 28 Nov 2026 10:11:47 +0000",
       "signal_type": "technical",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-05T16:16:12.894329"
+      "fetched_at": "2026-12-06T16:16:59.188031"
+    },
+    {
+      "id": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "title": "US official: China tested a new kind of space weapon nobody else has",
+      "source": "Space - Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "sector": "space",
+      "summary": "\"China appears to have done something the United States has not done.\"",
+      "date": "Sat, 05 Dec 2026 20:24:32 +0000",
+      "signal_type": "technical",
+      "relevance_score": 5.0,
+      "fetched_at": "2026-12-06T16:16:59.187959"
+    },
+    {
+      "id": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+      "title": "SpaceX launches intelligence-gathering satellites for the NRO",
+      "source": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+      "sector": "space",
+      "summary": "This will be the fifth mission of 2026 supporting the NRO\u2019s low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 1 p.m. PST (4 p.m. EST / 2100 UTC). <a cl",
+      "date": "Sat, 05 Dec 2026 18:44:12 +0000",
+      "signal_type": "technical",
+      "relevance_score": 6.0,
+      "fetched_at": "2026-12-06T16:16:59.188000"
     },
     {
       "id": "https://spaceflightnow.com/2026/11/23/live-coverage-spacex-to-launch-classified-payload-for-the-u-s-space-force-3/",
@@ -334,7 +334,7 @@
       "date": "Mon, 23 Nov 2026 22:21:32 +0000",
       "signal_type": "technical",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-05T16:16:12.894335"
+      "fetched_at": "2026-12-06T16:16:59.188039"
     },
     {
       "id": "https://spaceflightnow.com/2026/11/23/live-coverage-arianespaces-launches-amazon-leo-sats-amid-rocket-crunch/",
@@ -346,19 +346,7 @@
       "date": "Mon, 23 Nov 2026 22:14:49 +0000",
       "signal_type": "technical",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-05T16:16:12.894338"
-    },
-    {
-      "id": "https://spaceflightnow.com/2026/11/23/nasa-seeks-to-begin-intergalactic-freight-network-with-1-3-billion-block-purchase-of-rockets-orbital-transfer-vehicles/",
-      "title": "NASA seeks to begin \u2018intergalactic freight network\u2019 with $1.3 billion block purchase of rockets, orbital transfer vehicles",
-      "source": "Spaceflight Now",
-      "url": "https://spaceflightnow.com/2026/11/23/nasa-seeks-to-begin-intergalactic-freight-network-with-1-3-billion-block-purchase-of-rockets-orbital-transfer-vehicles/",
-      "sector": "space",
-      "summary": "NASA announced the purchase of multiple modes of transportation to the Moon\u2019s surface and cis-lunar space to help establish an understanding of what\u2019s needed to execute on their Moon Base program agen",
-      "date": "Mon, 23 Nov 2026 21:49:16 +0000",
-      "signal_type": "capital_deployment",
-      "relevance_score": 8.0,
-      "fetched_at": "2026-12-05T16:16:12.894341"
+      "fetched_at": "2026-12-06T16:16:59.188043"
     },
     {
       "id": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
@@ -366,11 +354,11 @@
       "source": "Spaceflight Now",
       "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
       "sector": "space",
-      "summary": "The Falcon 9 roared above Space Launch Complex 40 at Cape Canaveral Space Force Station on time, at 7:55 a.m. EST (1255 UTC), before tilting into a northeasterly trajectory and accelerating to more th",
+      "summary": "The Falcon 9 roared above Space Launch Complex 40 at Cape Canaveral Space Force Station on time, at 7:55 a.m. EST (1255 UTC). Along with the two radar-imaging spacecraft, the rocket carried three smal",
       "date": "Fri, 04 Dec 2026 21:48:47 +0000",
       "signal_type": "technical",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-05T16:16:12.894307"
+      "fetched_at": "2026-12-06T16:16:59.188004"
     },
     {
       "id": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
@@ -382,7 +370,7 @@
       "date": "Fri, 04 Dec 2026 18:27:06 +0000",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-05T16:16:12.894275"
+      "fetched_at": "2026-12-06T16:16:59.187963"
     },
     {
       "id": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
@@ -394,7 +382,7 @@
       "date": "Fri, 04 Dec 2026 16:16:49 +0000",
       "signal_type": "technical",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-05T16:16:12.894278"
+      "fetched_at": "2026-12-06T16:16:59.187967"
     },
     {
       "id": "https://www.energy-storage.news/trump-signs-baaja-into-law-bess-renewables-oil-and-gas-industries-all-claim-victory/",
@@ -406,7 +394,7 @@
       "date": "Fri, 04 Dec 2026 16:01:05 +0000",
       "signal_type": "regulatory",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-05T16:16:12.893929"
+      "fetched_at": "2026-12-06T16:16:59.187570"
     },
     {
       "id": "https://www.energy-storage.news/tariffs-feoc-and-interconnection-delays-compound-for-us-bess-developers-says-oci-energy-president/",
@@ -418,7 +406,7 @@
       "date": "Fri, 04 Dec 2026 14:02:22 +0000",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-05T16:16:12.894175"
+      "fetched_at": "2026-12-06T16:16:59.187854"
     },
     {
       "id": "https://www.energy-storage.news/multi-day-energy-storage-startup-noon-energy-deploys-first-commercial-scale-ess-in-california-pilot/",
@@ -430,7 +418,7 @@
       "date": "Fri, 04 Dec 2026 13:57:49 +0000",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-05T16:16:12.894181"
+      "fetched_at": "2026-12-06T16:16:59.187862"
     },
     {
       "id": "https://www.utilitydive.com/news/texas-puc-approves-el-paso-electrics-500m-gas-plant-to-serve-meta-data-ce/876401/",
@@ -442,7 +430,7 @@
       "date": "Fri, 04 Dec 2026 08:32:04 -0500",
       "signal_type": "regulatory",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-05T16:16:12.894224"
+      "fetched_at": "2026-12-06T16:16:59.187917"
     },
     {
       "id": "https://www.energy-storage.news/philippines-regulator-sets-comprehensive-rules-for-energy-storage-as-nation-targets-65gwh-of-deployments-by-2030/",
@@ -454,7 +442,7 @@
       "date": "Fri, 04 Dec 2026 03:44:13 +0000",
       "signal_type": "regulatory",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-05T16:16:12.894186"
+      "fetched_at": "2026-12-06T16:16:59.187868"
     },
     {
       "id": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/",
@@ -466,7 +454,7 @@
       "date": "Fri, 04 Dec 2026 01:38:38 +0000",
       "signal_type": "technical",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-05T16:16:12.894309"
+      "fetched_at": "2026-12-06T16:16:59.188008"
     },
     {
       "id": "https://www.energy-storage.news/ai-data-centre-boom-fuels-interest-in-emerging-solid-state-transformer-technologies-bnef-panel-hears/",
@@ -478,9 +466,9 @@
       "date": "Fri, 04 Dec 2026 01:34:19 +0000",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-05T16:16:12.894191"
+      "fetched_at": "2026-12-06T16:16:59.187874"
     }
   ],
   "regulations": [],
-  "last_update": "2026-12-05T16:16:13.717142"
+  "last_update": "2026-12-06T16:16:59.572040"
 }
