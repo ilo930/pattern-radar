@@ -10,7 +10,7 @@
       "date": "Wed, 09 Dec 2026 23:04:03 +0000",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-12T00:21:47.319929"
+      "fetched_at": "2026-12-12T22:59:55.020320"
     },
     {
       "id": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
@@ -22,7 +22,7 @@
       "date": "Wed, 09 Dec 2026 19:50:20 +0000",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-12T00:21:47.319931"
+      "fetched_at": "2026-12-12T22:59:55.020324"
     },
     {
       "id": "https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station/",
@@ -34,7 +34,7 @@
       "date": "Wed, 09 Dec 2026 14:03:21 +0000",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-12T00:21:47.319955"
+      "fetched_at": "2026-12-12T22:59:55.020349"
     },
     {
       "id": "https://www.utilitydive.com/news/massachusetts-municipal-vpp-adds-another-battery-option/876824/",
@@ -46,7 +46,7 @@
       "date": "Wed, 09 Dec 2026 10:59:39 -0500",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-12T00:21:47.319910"
+      "fetched_at": "2026-12-12T22:59:55.020287"
     },
     {
       "id": "https://www.utilitydive.com/news/nextera-dominion-merger-agreement-south-carolina/876809/",
@@ -58,7 +58,7 @@
       "date": "Wed, 09 Dec 2026 09:57:14 -0500",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-12T00:21:47.319913"
+      "fetched_at": "2026-12-12T22:59:55.020291"
     },
     {
       "id": "https://www.utilitydive.com/news/heres-a-plan-to-save-texas-ratepayers-up-to-22-billion-in-transmission-co/876650/",
@@ -70,7 +70,7 @@
       "date": "Wed, 09 Dec 2026 08:26:24 -0500",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-12T00:21:47.319917"
+      "fetched_at": "2026-12-12T22:59:55.020295"
     },
     {
       "id": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
@@ -82,7 +82,7 @@
       "date": "Tue, 08 Dec 2026 02:25:21 +0000",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-12T00:21:47.319934"
+      "fetched_at": "2026-12-12T22:59:55.020328"
     },
     {
       "id": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/",
@@ -94,7 +94,7 @@
       "date": "Tue, 01 Dec 2026 15:47:48 +0000",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-12T00:21:47.319977"
+      "fetched_at": "2026-12-12T22:59:55.020386"
     },
     {
       "id": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
@@ -106,7 +106,7 @@
       "date": "Thu, 10 Dec 2026 15:00:00 +0000",
       "signal_type": "capital_deployment",
       "relevance_score": 7.0,
-      "fetched_at": "2026-12-12T00:21:47.319926"
+      "fetched_at": "2026-12-12T22:59:55.020316"
     },
     {
       "id": "https://www.energy-storage.news/otero-county-approves-up-to-us468-million-in-bonds-for-two-nextera-bess-projects-in-new-mexico/",
@@ -118,7 +118,7 @@
       "date": "Thu, 10 Dec 2026 13:32:52 +0000",
       "signal_type": "capital_deployment",
       "relevance_score": 8.0,
-      "fetched_at": "2026-12-12T00:21:47.319858"
+      "fetched_at": "2026-12-12T22:59:55.020220"
     },
     {
       "id": "https://www.utilitydive.com/news/the-most-detailed-utility-data-ever-made-public-could-change-everything/876834/",
@@ -130,7 +130,7 @@
       "date": "Thu, 10 Dec 2026 12:00:00 -0500",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-12T00:21:47.319896"
+      "fetched_at": "2026-12-12T22:59:55.020269"
     },
     {
       "id": "https://www.utilitydive.com/news/nypa-renewable-storage-strategic-plan/876979/",
@@ -142,7 +142,7 @@
       "date": "Thu, 10 Dec 2026 11:59:31 -0500",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-12T00:21:47.319900"
+      "fetched_at": "2026-12-12T22:59:55.020275"
     },
     {
       "id": "https://www.energy-storage.news/utility-ppc-group-brings-greeces-first-4-hour-duration-large-scale-bess-online/",
@@ -154,7 +154,7 @@
       "date": "Thu, 10 Dec 2026 11:08:38 +0000",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-12T00:21:47.319862"
+      "fetched_at": "2026-12-12T22:59:55.020225"
     },
     {
       "id": "https://www.utilitydive.com/news/ap1000-ready-no-one-wants-to-go-first-after-vogtle/875502/",
@@ -166,7 +166,7 @@
       "date": "Thu, 10 Dec 2026 10:47:45 -0500",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-12T00:21:47.319903"
+      "fetched_at": "2026-12-12T22:59:55.020279"
     },
     {
       "id": "https://www.energy-storage.news/kyon-starts-building-200mwh-battery-in-germany-alight-building-60mwh-in-finland/",
@@ -178,7 +178,7 @@
       "date": "Thu, 10 Dec 2026 10:13:24 +0000",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-12T00:21:47.319866"
+      "fetched_at": "2026-12-12T22:59:55.020230"
     },
     {
       "id": "https://www.energy-storage.news/amea-power-closes-financing-for-egypts-first-standalone-battery-storage-projects/",
@@ -190,7 +190,7 @@
       "date": "Thu, 10 Dec 2026 10:08:33 +0000",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-12T00:21:47.319877"
+      "fetched_at": "2026-12-12T22:59:55.020246"
     },
     {
       "id": "https://www.utilitydive.com/news/nuclear-developers-vying-to-build-in-new-york-outline-risk-mitigation-strat/876946/",
@@ -202,7 +202,7 @@
       "date": "Thu, 10 Dec 2026 09:42:49 -0500",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-12T00:21:47.319906"
+      "fetched_at": "2026-12-12T22:59:55.020283"
     },
     {
       "id": "https://www.energy-storage.news/global-energy-storage-cost-reductions-slow-sharply-in-2026-as-lithium-ion-prices-rise-bnef/",
@@ -214,7 +214,7 @@
       "date": "Thu, 10 Dec 2026 06:03:27 +0000",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-12T00:21:47.319881"
+      "fetched_at": "2026-12-12T22:59:55.020251"
     },
     {
       "id": "https://www.energy-storage.news/new-south-wales-picks-7-1gw-renewables-12-3gwh-long-duration-storage-in-australian-states-record-breaking-tenders/",
@@ -226,7 +226,7 @@
       "date": "Thu, 10 Dec 2026 03:49:02 +0000",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-12T00:21:47.319884"
+      "fetched_at": "2026-12-12T22:59:55.020256"
     },
     {
       "id": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
@@ -238,7 +238,7 @@
       "date": "Thu, 10 Dec 2026 02:03:43 +0000",
       "signal_type": "technical",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-12T00:21:47.319952"
+      "fetched_at": "2026-12-12T22:59:55.020345"
     },
     {
       "id": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
@@ -250,7 +250,31 @@
       "date": "Sat, 28 Nov 2026 19:17:04 +0000",
       "signal_type": "technical",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-12T00:21:47.319980"
+      "fetched_at": "2026-12-12T22:59:55.020390"
+    },
+    {
+      "id": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+      "title": "For sale: Custom space program, ready to launch",
+      "source": "Space - Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+      "sector": "space",
+      "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
+      "date": "Sat, 12 Dec 2026 12:11:14 +0000",
+      "signal_type": "technical",
+      "relevance_score": 6.0,
+      "fetched_at": "2026-12-12T22:59:55.020300"
+    },
+    {
+      "id": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+      "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+      "source": "Space - Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+      "sector": "space",
+      "summary": "95,000 pages: A transcription odyssey.",
+      "date": "Sat, 12 Dec 2026 11:00:57 +0000",
+      "signal_type": "news",
+      "relevance_score": 5.0,
+      "fetched_at": "2026-12-12T22:59:55.020304"
     },
     {
       "id": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
@@ -262,7 +286,7 @@
       "date": "Sat, 05 Dec 2026 20:24:32 +0000",
       "signal_type": "technical",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-12T00:21:47.319940"
+      "fetched_at": "2026-12-12T22:59:55.020337"
     },
     {
       "id": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
@@ -274,7 +298,7 @@
       "date": "Sat, 05 Dec 2026 18:44:12 +0000",
       "signal_type": "technical",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-12T00:21:47.319969"
+      "fetched_at": "2026-12-12T22:59:55.020373"
     },
     {
       "id": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
@@ -286,7 +310,7 @@
       "date": "Mon, 07 Dec 2026 22:45:02 +0000",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-12T00:21:47.319958"
+      "fetched_at": "2026-12-12T22:59:55.020354"
     },
     {
       "id": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
@@ -298,7 +322,7 @@
       "date": "Mon, 07 Dec 2026 15:08:07 +0000",
       "signal_type": "technical",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-12T00:21:47.319960"
+      "fetched_at": "2026-12-12T22:59:55.020358"
     },
     {
       "id": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
@@ -310,7 +334,7 @@
       "date": "Mon, 07 Dec 2026 13:20:40 +0000",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-12T00:21:47.319937"
+      "fetched_at": "2026-12-12T22:59:55.020333"
     },
     {
       "id": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
@@ -322,7 +346,7 @@
       "date": "Fri, 11 Dec 2026 20:07:30 +0000",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-12T00:21:47.319920"
+      "fetched_at": "2026-12-12T22:59:55.020308"
     },
     {
       "id": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/",
@@ -334,7 +358,7 @@
       "date": "Fri, 11 Dec 2026 13:34:23 +0000",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-12T00:21:47.319923"
+      "fetched_at": "2026-12-12T22:59:55.020312"
     },
     {
       "id": "https://www.energy-storage.news/from-macse-to-merchant-how-italian-bess-industry-has-matured-through-the-cold-shower-of-state-backed-auctions/",
@@ -346,7 +370,7 @@
       "date": "Fri, 11 Dec 2026 12:08:52 +0000",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-12T00:21:47.319610"
+      "fetched_at": "2026-12-12T22:59:55.019857"
     },
     {
       "id": "https://www.energy-storage.news/new-york-power-authority-targets-2-8gw-of-new-battery-storage-in-draft-strategic-plan/",
@@ -358,7 +382,7 @@
       "date": "Fri, 11 Dec 2026 10:46:18 +0000",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-12T00:21:47.319844"
+      "fetched_at": "2026-12-12T22:59:55.020200"
     },
     {
       "id": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/",
@@ -370,7 +394,7 @@
       "date": "Fri, 11 Dec 2026 09:07:04 -0500",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-12T00:21:47.319888"
+      "fetched_at": "2026-12-12T22:59:55.020261"
     },
     {
       "id": "https://www.utilitydive.com/news/ferc-to-flex-new-transmission-powers-but-staffing-limits-pose-challenge-o/876930/",
@@ -382,7 +406,7 @@
       "date": "Fri, 11 Dec 2026 08:44:26 -0500",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-12T00:21:47.319892"
+      "fetched_at": "2026-12-12T22:59:55.020265"
     },
     {
       "id": "https://www.energy-storage.news/saft-signs-200mwh-battery-storage-supply-deal-in-japan-with-rs-asset-advisors/",
@@ -394,7 +418,7 @@
       "date": "Fri, 11 Dec 2026 08:19:41 +0000",
       "signal_type": "supply_shock",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-12T00:21:47.319850"
+      "fetched_at": "2026-12-12T22:59:55.020210"
     },
     {
       "id": "https://www.energy-storage.news/catl-opens-6-9gwh-battery-cell-factory-in-indonesia-serving-ev-and-bess-markets/",
@@ -406,7 +430,7 @@
       "date": "Fri, 11 Dec 2026 06:50:34 +0000",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-12T00:21:47.319854"
+      "fetched_at": "2026-12-12T22:59:55.020215"
     },
     {
       "id": "https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/",
@@ -418,7 +442,7 @@
       "date": "Fri, 11 Dec 2026 02:11:23 +0000",
       "signal_type": "capital_deployment",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-12T00:21:47.319949"
+      "fetched_at": "2026-12-12T22:59:55.020341"
     },
     {
       "id": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
@@ -430,31 +454,7 @@
       "date": "Fri, 04 Dec 2026 21:48:47 +0000",
       "signal_type": "technical",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-12T00:21:47.319972"
-    },
-    {
-      "id": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
-      "title": "The European Space Agency is seeking its own human spaceflight program",
-      "source": "Space - Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
-      "sector": "space",
-      "summary": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
-      "date": "Fri, 04 Dec 2026 18:27:06 +0000",
-      "signal_type": "news",
-      "relevance_score": 5.0,
-      "fetched_at": "2026-12-12T00:21:47.319944"
-    },
-    {
-      "id": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
-      "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
-      "source": "Space - Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
-      "sector": "space",
-      "summary": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
-      "date": "Fri, 04 Dec 2026 16:16:49 +0000",
-      "signal_type": "technical",
-      "relevance_score": 6.0,
-      "fetched_at": "2026-12-12T00:21:47.319947"
+      "fetched_at": "2026-12-12T22:59:55.020378"
     },
     {
       "id": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/",
@@ -466,9 +466,9 @@
       "date": "Fri, 04 Dec 2026 01:38:38 +0000",
       "signal_type": "technical",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-12T00:21:47.319975"
+      "fetched_at": "2026-12-12T22:59:55.020382"
     }
   ],
   "regulations": [],
-  "last_update": "2026-12-12T00:21:47.793466"
+  "last_update": "2026-12-12T22:59:55.648304"
 }
