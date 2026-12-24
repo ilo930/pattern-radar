@@ -1,8 +1,56 @@
 {
   "news": [
     {
+      "id": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+      "source": "Space - Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+      "sector": "space",
+      "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+      "date": "Wed, 23 Dec 2026 21:00:50 +0000",
+      "signal_type": "news",
+      "relevance_score": 5.0,
+      "fetched_at": "2026-12-24T14:45:39.968611"
+    },
+    {
+      "id": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+      "title": "One of the most intricate planetary missions ever stung by its own complexity",
+      "source": "Space - Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+      "sector": "space",
+      "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
+      "date": "Wed, 23 Dec 2026 19:00:10 +0000",
+      "signal_type": "news",
+      "relevance_score": 5.0,
+      "fetched_at": "2026-12-24T14:45:39.968614"
+    },
+    {
+      "id": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+      "title": "Starship\u2019s triumph in Texas this week is a victory for NASA, too",
+      "source": "Space - Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+      "sector": "space",
+      "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
+      "date": "Wed, 23 Dec 2026 15:34:47 +0000",
+      "signal_type": "news",
+      "relevance_score": 6.0,
+      "fetched_at": "2026-12-24T14:45:39.968616"
+    },
+    {
+      "id": "https://www.energy-storage.news/year-in-review-ipp-contourglobal-on-solar-after-sunset-and-why-europe-needs-a-better-tolling-and-ppa-culture/",
+      "title": "Year in Review: IPP ContourGlobal on \u2018solar after sunset\u2019 and why Europe needs a better tolling and PPA culture",
+      "source": "Energy-Storage.News",
+      "url": "https://www.energy-storage.news/year-in-review-ipp-contourglobal-on-solar-after-sunset-and-why-europe-needs-a-better-tolling-and-ppa-culture/",
+      "sector": "energy-storage",
+      "summary": "Antonio Cammisecra, president and CEO of developer ContourGlobal, takes part in our annual Q&#038;A series.",
+      "date": "Wed, 23 Dec 2026 14:58:51 +0000",
+      "signal_type": "news",
+      "relevance_score": 5.0,
+      "fetched_at": "2026-12-24T14:45:39.968541"
+    },
+    {
       "id": "https://www.energy-storage.news/year-in-review-organic-flow-battery-tech-startup-cmblu-on-why-the-market-needs-more-than-lithium-ion/",
-      "title": "Year in Review: Organic flow battery tech startup CMBLU on why the market needs more than lithium-ion",
+      "title": "Year in Review: Flow battery tech startup CMBLU on why the market needs more than lithium-ion",
       "source": "Energy-Storage.News",
       "url": "https://www.energy-storage.news/year-in-review-organic-flow-battery-tech-startup-cmblu-on-why-the-market-needs-more-than-lithium-ion/",
       "sector": "energy-storage",
@@ -10,7 +58,7 @@
       "date": "Wed, 23 Dec 2026 13:38:05 +0000",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-23T14:45:02.899393"
+      "fetched_at": "2026-12-24T14:45:39.968544"
     },
     {
       "id": "https://www.energy-storage.news/neovolta-signs-9gwh-supply-agreement-with-us-sk-on-subsidiary/",
@@ -22,7 +70,7 @@
       "date": "Wed, 23 Dec 2026 13:19:16 +0000",
       "signal_type": "supply_shock",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-23T14:45:02.899645"
+      "fetched_at": "2026-12-24T14:45:39.968548"
     },
     {
       "id": "https://www.energy-storage.news/best-of-esn-premium-in-2026/",
@@ -34,7 +82,19 @@
       "date": "Wed, 23 Dec 2026 13:06:17 +0000",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-23T14:45:02.899652"
+      "fetched_at": "2026-12-24T14:45:39.968551"
+    },
+    {
+      "id": "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/",
+      "title": "PPL, Camus Energy partner on flexible interconnection for data centers",
+      "source": "Utility Dive - Latest News",
+      "url": "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/",
+      "sector": "energy-storage",
+      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/beXAVjM_WHVH6cXmxGW64gTDo5vSc1PqozItqCm6tK4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTYxODUwODM0X0lLN2hJ",
+      "date": "Wed, 23 Dec 2026 11:01:45 -0500",
+      "signal_type": "news",
+      "relevance_score": 5.0,
+      "fetched_at": "2026-12-24T14:45:39.968575"
     },
     {
       "id": "https://www.energy-storage.news/a-year-in-energy-storage-news-exclusive-guest-blogs-part-one-january-to-june-2026/",
@@ -46,7 +106,7 @@
       "date": "Wed, 23 Dec 2026 10:16:35 +0000",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-23T14:45:02.899658"
+      "fetched_at": "2026-12-24T14:45:39.968557"
     },
     {
       "id": "https://www.energy-storage.news/hithium-announces-new-bess-for-ldes-era-an-analysis-and-comparison/",
@@ -58,7 +118,7 @@
       "date": "Wed, 23 Dec 2026 10:08:44 +0000",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-23T14:45:02.899663"
+      "fetched_at": "2026-12-24T14:45:39.968567"
     },
     {
       "id": "https://www.energy-storage.news/indias-standalone-battery-storage-tenders-risk-a-race-to-the-bottom-on-tariffs-ieefa-says/",
@@ -70,19 +130,7 @@
       "date": "Wed, 23 Dec 2026 09:27:41 +0000",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-23T14:45:02.899668"
-    },
-    {
-      "id": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
-      "title": "Everyone's pivoting to military space\u2014except this deep space startup",
-      "source": "Space - Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
-      "sector": "space",
-      "summary": "Can one build a profitable space company whose primary purpose is space exploration?",
-      "date": "Wed, 16 Dec 2026 14:43:16 +0000",
-      "signal_type": "news",
-      "relevance_score": 5.0,
-      "fetched_at": "2026-12-23T14:45:02.899792"
+      "fetched_at": "2026-12-24T14:45:39.968571"
     },
     {
       "id": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
@@ -94,7 +142,7 @@
       "date": "Wed, 16 Dec 2026 00:39:49 +0000",
       "signal_type": "technical",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-23T14:45:02.899832"
+      "fetched_at": "2026-12-24T14:45:39.968663"
     },
     {
       "id": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
@@ -106,7 +154,7 @@
       "date": "Tue, 22 Dec 2026 23:26:38 +0000",
       "signal_type": "technical",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-23T14:45:02.899801"
+      "fetched_at": "2026-12-24T14:45:39.968641"
     },
     {
       "id": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
@@ -118,7 +166,7 @@
       "date": "Tue, 22 Dec 2026 23:14:44 +0000",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-23T14:45:02.899743"
+      "fetched_at": "2026-12-24T14:45:39.968619"
     },
     {
       "id": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
@@ -130,7 +178,7 @@
       "date": "Tue, 22 Dec 2026 22:30:19 +0000",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-23T14:45:02.899748"
+      "fetched_at": "2026-12-24T14:45:39.968622"
     },
     {
       "id": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
@@ -142,47 +190,11 @@
       "date": "Tue, 22 Dec 2026 15:22:25 +0000",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-23T14:45:02.899752"
-    },
-    {
-      "id": "https://www.energy-storage.news/global-bess-deployments-down-5-in-november-but-up-41-year-to-date/",
-      "title": "Global BESS deployments: down 5% in November, but up 41% year-to-date",
-      "source": "Energy-Storage.News",
-      "url": "https://www.energy-storage.news/global-bess-deployments-down-5-in-november-but-up-41-year-to-date/",
-      "sector": "energy-storage",
-      "summary": "Just over 19GWh of grid-scale BESS came online globally in November, 5% lower than the same period last year, but the figure for January-November is up 41%.",
-      "date": "Tue, 22 Dec 2026 15:05:21 +0000",
-      "signal_type": "news",
-      "relevance_score": 6.0,
-      "fetched_at": "2026-12-23T14:45:02.899673"
-    },
-    {
-      "id": "https://www.energy-storage.news/a-new-day-for-the-energy-transition/",
-      "title": "A new day for the energy transition",
-      "source": "Energy-Storage.News",
-      "url": "https://www.energy-storage.news/a-new-day-for-the-energy-transition/",
-      "sector": "energy-storage",
-      "summary": "Chris Nelder takes stock of current trends in the wake of the US midterm elections and a wave of electrification through renewables taking hold across the globe.",
-      "date": "Tue, 22 Dec 2026 14:53:49 +0000",
-      "signal_type": "news",
-      "relevance_score": 5.0,
-      "fetched_at": "2026-12-23T14:45:02.899681"
-    },
-    {
-      "id": "https://www.energy-storage.news/texas-regulator-clears-cost-recovery-for-six-xcel-bess-project-ppas-across-three-states/",
-      "title": "Texas regulator clears cost recovery for six Xcel BESS project PPAs across three states",
-      "source": "Energy-Storage.News",
-      "url": "https://www.energy-storage.news/texas-regulator-clears-cost-recovery-for-six-xcel-bess-project-ppas-across-three-states/",
-      "sector": "energy-storage",
-      "summary": "The Public Utility Commission of Texas (PUCT) has decided to allow utility Xcel Energy to recover costs associated with six battery energy storage systems (BESS) in Texas, Oklahoma, and New Mexico.",
-      "date": "Tue, 22 Dec 2026 14:07:16 +0000",
-      "signal_type": "news",
-      "relevance_score": 6.0,
-      "fetched_at": "2026-12-23T14:45:02.899693"
+      "fetched_at": "2026-12-24T14:45:39.968624"
     },
     {
       "id": "https://www.utilitydive.com/news/transmission-spending-to-blame-for-20-of-retail-electricity-price-rise-lb/886599/",
-      "title": "Transmission spending to blame for 20% of retail electricity price rise: LBL",
+      "title": "Transmission spending to blame for 20% of retail electricity price rise: LBNL",
       "source": "Utility Dive - Latest News",
       "url": "https://www.utilitydive.com/news/transmission-spending-to-blame-for-20-of-retail-electricity-price-rise-lb/886599/",
       "sector": "energy-storage",
@@ -190,7 +202,7 @@
       "date": "Tue, 22 Dec 2026 12:51:27 -0500",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-23T14:45:02.899702"
+      "fetched_at": "2026-12-24T14:45:39.968579"
     },
     {
       "id": "https://www.utilitydive.com/news/us-could-face-shortfall-of-critical-grid-equipment-by-2030-johns-hopkins-r/886594/",
@@ -202,19 +214,7 @@
       "date": "Tue, 22 Dec 2026 12:21:21 -0500",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-23T14:45:02.899706"
-    },
-    {
-      "id": "https://www.energy-storage.news/energy-storage-news-most-read-news-stories-of-2026/",
-      "title": "Energy-Storage.news most-read news stories of 2026",
-      "source": "Energy-Storage.News",
-      "url": "https://www.energy-storage.news/energy-storage-news-most-read-news-stories-of-2026/",
-      "sector": "energy-storage",
-      "summary": "Time for our yearly look back at the most-read news articles published here at Energy-Storage.news, with a mix of familiar names and some surprise inclusions.",
-      "date": "Tue, 22 Dec 2026 11:57:28 +0000",
-      "signal_type": "news",
-      "relevance_score": 6.0,
-      "fetched_at": "2026-12-23T14:45:02.899698"
+      "fetched_at": "2026-12-24T14:45:39.968583"
     },
     {
       "id": "https://www.utilitydive.com/news/lightshift-dominion-virginia-ink-15-year-contract-for-29-mw-battery-system/886588/",
@@ -226,7 +226,7 @@
       "date": "Tue, 22 Dec 2026 11:48:45 -0500",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-23T14:45:02.899711"
+      "fetched_at": "2026-12-24T14:45:39.968586"
     },
     {
       "id": "https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468/",
@@ -238,7 +238,7 @@
       "date": "Tue, 22 Dec 2026 11:17:09 -0500",
       "signal_type": "regulatory",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-23T14:45:02.899715"
+      "fetched_at": "2026-12-24T14:45:39.968590"
     },
     {
       "id": "https://www.utilitydive.com/news/one-step-forward-two-steps-back-faster-permitting-with-no-hardware-doesn/886011/",
@@ -250,7 +250,7 @@
       "date": "Tue, 22 Dec 2026 09:32:44 -0500",
       "signal_type": "regulatory",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-23T14:45:02.899719"
+      "fetched_at": "2026-12-24T14:45:39.968593"
     },
     {
       "id": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
@@ -262,19 +262,79 @@
       "date": "Tue, 22 Dec 2026 03:49:39 +0000",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-23T14:45:02.899756"
+      "fetched_at": "2026-12-24T14:45:39.968627"
     },
     {
-      "id": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
-      "title": "The satellite launch market is broken\u2014how might we fix it?",
-      "source": "Space - Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
+      "id": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
+      "title": "Emergency spacewalk begins to replace failed space station coolant pump",
+      "source": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
       "sector": "space",
-      "summary": "Despite a glut of satellites, no one is ready to step in for SpaceX.",
-      "date": "Tue, 15 Dec 2026 14:55:42 +0000",
-      "signal_type": "technical",
+      "summary": "Two astronauts floated outside the International Space Station Thursday for an urgent Christmas Eve spacewalk, the first of at least two needed to replace an ammonia pump that failed Monday, shutting ",
+      "date": "Thu, 24 Dec 2026 13:35:32 +0000",
+      "signal_type": "news",
+      "relevance_score": 5.0,
+      "fetched_at": "2026-12-24T14:45:39.968636"
+    },
+    {
+      "id": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+      "source": "Space - Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+      "sector": "space",
+      "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+      "date": "Thu, 24 Dec 2026 12:00:10 +0000",
+      "signal_type": "news",
+      "relevance_score": 5.0,
+      "fetched_at": "2026-12-24T14:45:39.968608"
+    },
+    {
+      "id": "https://www.energy-storage.news/year-in-review-twaice-on-the-bess-industrys-shifting-approach-to-battery-analytics/",
+      "title": "Year in Review: TWAICE on the BESS industry\u2019s shifting approach to battery analytics",
+      "source": "Energy-Storage.News",
+      "url": "https://www.energy-storage.news/year-in-review-twaice-on-the-bess-industrys-shifting-approach-to-battery-analytics/",
+      "sector": "energy-storage",
+      "summary": "Stephan Rohr, Founder and Co-CEO of TWAICE, discusses how the industry's approach to battery analytics is changing, as part of our annual Year in Review series.",
+      "date": "Thu, 24 Dec 2026 07:09:39 +0000",
+      "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-23T14:45:02.899797"
+      "fetched_at": "2026-12-24T14:45:39.968290"
+    },
+    {
+      "id": "https://www.energy-storage.news/a-year-in-energy-storage-news-exclusive-guest-blogs-part-two-july-to-december/",
+      "title": "A year in Energy-Storage.news exclusive Guest Blogs Part Two: July to December",
+      "source": "Energy-Storage.News",
+      "url": "https://www.energy-storage.news/a-year-in-energy-storage-news-exclusive-guest-blogs-part-two-july-to-december/",
+      "sector": "energy-storage",
+      "summary": "It\u2019s Part 2 in our full recap of Energy-Storage.news Guest Blogs, covering the second half of 2026.",
+      "date": "Thu, 24 Dec 2026 06:58:15 +0000",
+      "signal_type": "news",
+      "relevance_score": 6.0,
+      "fetched_at": "2026-12-24T14:45:39.968531"
+    },
+    {
+      "id": "https://www.energy-storage.news/hithium-and-rept-battero-sign-bess-deals-in-thailand-and-japan/",
+      "title": "Hithium and Rept Battero sign BESS deals in Thailand and Japan",
+      "source": "Energy-Storage.News",
+      "url": "https://www.energy-storage.news/hithium-and-rept-battero-sign-bess-deals-in-thailand-and-japan/",
+      "sector": "energy-storage",
+      "summary": "Major Chinese energy storage players Hithium and Rept Battero have announced deals that advance their position in markets across Asia.",
+      "date": "Thu, 24 Dec 2026 06:07:40 +0000",
+      "signal_type": "news",
+      "relevance_score": 6.0,
+      "fetched_at": "2026-12-24T14:45:39.968538"
+    },
+    {
+      "id": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/",
+      "title": "NASA orders emergency spacewalks to replace space station cooling system pump",
+      "source": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/",
+      "sector": "space",
+      "summary": "An ammonia pump in one of the International Space Station's two primary cooling systems failed Monday, prompting power downs to prevent critical equipment from overheating. NASA managers Tuesday order",
+      "date": "Thu, 24 Dec 2026 01:34:58 +0000",
+      "signal_type": "news",
+      "relevance_score": 5.0,
+      "fetched_at": "2026-12-24T14:45:39.968639"
     },
     {
       "id": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/",
@@ -286,31 +346,19 @@
       "date": "Thu, 17 Dec 2026 22:42:01 +0000",
       "signal_type": "technical",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-23T14:45:02.899821"
-    },
-    {
-      "id": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
-      "title": "ESA member states approve 1% of funding required for human spaceflight program",
-      "source": "Space - Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
-      "sector": "space",
-      "summary": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
-      "date": "Thu, 17 Dec 2026 12:15:24 +0000",
-      "signal_type": "capital_deployment",
-      "relevance_score": 7.0,
-      "fetched_at": "2026-12-23T14:45:02.899788"
+      "fetched_at": "2026-12-24T14:45:39.968661"
     },
     {
       "id": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
-      "title": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
+      "title": "Arianespace launch of Metop-SGB1 delayed to January",
       "source": "Spaceflight Now",
       "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
       "sector": "space",
-      "summary": "The satellite is the second in a pair of polar-orbiting spacecraft to monitor weather and climate impacts. Liftoff from Europe\u2019s Spaceport in French Guiana is scheduled for Tuesday, Dec. 22, at 9:36 p",
+      "summary": "The satellite is the second in a pair of polar-orbiting spacecraft to monitor weather and climate impacts. The launch was delayed to no earlier than early January. <a class=\"mh-excerpt-more\" href=\"htt",
       "date": "Sun, 20 Dec 2026 23:40:59 +0000",
       "signal_type": "technical",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-23T14:45:02.899805"
+      "fetched_at": "2026-12-24T14:45:39.968644"
     },
     {
       "id": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
@@ -322,19 +370,7 @@
       "date": "Sun, 20 Dec 2026 14:24:25 +0000",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-23T14:45:02.899810"
-    },
-    {
-      "id": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
-      "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
-      "source": "Spaceflight Now",
-      "url": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
-      "sector": "space",
-      "summary": "SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off its transport barge at Kennedy Space Center for the move to the company's new Gigabay ",
-      "date": "Sun, 13 Dec 2026 12:59:40 +0000",
-      "signal_type": "technical",
-      "relevance_score": 6.0,
-      "fetched_at": "2026-12-23T14:45:02.899845"
+      "fetched_at": "2026-12-24T14:45:39.968647"
     },
     {
       "id": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
@@ -346,7 +382,7 @@
       "date": "Mon, 21 Dec 2026 19:11:18 +0000",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-23T14:45:02.899760"
+      "fetched_at": "2026-12-24T14:45:39.968631"
     },
     {
       "id": "https://www.utilitydive.com/news/washington-state-passes-heat-pump-forward-commercial-energy-code/886298/",
@@ -358,7 +394,7 @@
       "date": "Mon, 21 Dec 2026 12:23:47 -0500",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-23T14:45:02.899723"
+      "fetched_at": "2026-12-24T14:45:39.968596"
     },
     {
       "id": "https://www.utilitydive.com/news/texas-to-require-large-loads-to-pay-transmission-costs-based-on-85-of-peak/886432/",
@@ -370,7 +406,7 @@
       "date": "Mon, 21 Dec 2026 10:42:09 -0500",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-23T14:45:02.899727"
+      "fetched_at": "2026-12-24T14:45:39.968599"
     },
     {
       "id": "https://www.utilitydive.com/news/states-will-decide-if-americans-benefit-from-baajas-clean-energy-promise/876267/",
@@ -382,7 +418,7 @@
       "date": "Mon, 21 Dec 2026 10:05:16 -0500",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-23T14:45:02.899731"
+      "fetched_at": "2026-12-24T14:45:39.968602"
     },
     {
       "id": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
@@ -394,19 +430,7 @@
       "date": "Mon, 14 Dec 2026 03:15:41 +0000",
       "signal_type": "technical",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-23T14:45:02.899836"
-    },
-    {
-      "id": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
-      "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
-      "source": "Spaceflight Now",
-      "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
-      "sector": "space",
-      "summary": "The mission was the fourth in support of the U.S. Space Force\u2019s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m.",
-      "date": "Mon, 14 Dec 2026 01:15:02 +0000",
-      "signal_type": "technical",
-      "relevance_score": 6.0,
-      "fetched_at": "2026-12-23T14:45:02.899840"
+      "fetched_at": "2026-12-24T14:45:39.968666"
     },
     {
       "id": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
@@ -418,7 +442,7 @@
       "date": "Fri, 18 Dec 2026 22:46:37 +0000",
       "signal_type": "technical",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-23T14:45:02.899813"
+      "fetched_at": "2026-12-24T14:45:39.968655"
     },
     {
       "id": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
@@ -430,19 +454,7 @@
       "date": "Fri, 18 Dec 2026 21:06:44 +0000",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-23T14:45:02.899764"
-    },
-    {
-      "id": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
-      "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
-      "source": "Space - Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
-      "sector": "space",
-      "summary": "\"Could there be a spot that could do that without putting the population at risk?\"",
-      "date": "Fri, 18 Dec 2026 12:00:01 +0000",
-      "signal_type": "technical",
-      "relevance_score": 6.0,
-      "fetched_at": "2026-12-23T14:45:02.899784"
+      "fetched_at": "2026-12-24T14:45:39.968633"
     },
     {
       "id": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/",
@@ -454,19 +466,7 @@
       "date": "Fri, 18 Dec 2026 11:12:41 -0500",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-23T14:45:02.899736"
-    },
-    {
-      "id": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
-      "title": "Construction begins on large gas plant with carbon capture, possibly a US first",
-      "source": "Utility Dive - Latest News",
-      "url": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
-      "sector": "energy-storage",
-      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/aiovwBcfrMa2KgS1soPIgqDFAEg2kEEwqO9IwIxfmQU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BTURfRGVjYXR1ci5qcGc=.webp\" /></div><",
-      "date": "Fri, 18 Dec 2026 10:13:01 -0500",
-      "signal_type": "news",
-      "relevance_score": 5.0,
-      "fetched_at": "2026-12-23T14:45:02.899740"
+      "fetched_at": "2026-12-24T14:45:39.968605"
     },
     {
       "id": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
@@ -478,9 +478,9 @@
       "date": "Fri, 18 Dec 2026 02:17:01 +0000",
       "signal_type": "technical",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-23T14:45:02.899817"
+      "fetched_at": "2026-12-24T14:45:39.968658"
     }
   ],
   "regulations": [],
-  "last_update": "2026-12-23T14:45:03.442221"
+  "last_update": "2026-12-24T14:45:40.209435"
 }
