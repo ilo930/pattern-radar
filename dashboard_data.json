@@ -10,7 +10,7 @@
       "date": "Wed, 23 Dec 2026 21:00:50 +0000",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-28T17:38:33.907854"
+      "fetched_at": "2026-12-29T15:42:31.165767"
     },
     {
       "id": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
@@ -22,7 +22,7 @@
       "date": "Wed, 23 Dec 2026 19:00:10 +0000",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-28T17:38:33.907856"
+      "fetched_at": "2026-12-29T15:42:31.165770"
     },
     {
       "id": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
@@ -34,7 +34,7 @@
       "date": "Wed, 23 Dec 2026 15:34:47 +0000",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-28T17:38:33.907859"
+      "fetched_at": "2026-12-29T15:42:31.165773"
     },
     {
       "id": "https://www.energy-storage.news/year-in-review-ipp-contourglobal-on-solar-after-sunset-and-why-europe-needs-a-better-tolling-and-ppa-culture/",
@@ -46,7 +46,7 @@
       "date": "Wed, 23 Dec 2026 14:58:51 +0000",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-28T17:38:33.907784"
+      "fetched_at": "2026-12-29T15:42:31.165697"
     },
     {
       "id": "https://www.energy-storage.news/year-in-review-organic-flow-battery-tech-startup-cmblu-on-why-the-market-needs-more-than-lithium-ion/",
@@ -58,7 +58,7 @@
       "date": "Wed, 23 Dec 2026 13:38:05 +0000",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-28T17:38:33.907788"
+      "fetched_at": "2026-12-29T15:42:31.165700"
     },
     {
       "id": "https://www.energy-storage.news/neovolta-signs-9gwh-supply-agreement-with-us-sk-on-subsidiary/",
@@ -70,7 +70,7 @@
       "date": "Wed, 23 Dec 2026 13:19:16 +0000",
       "signal_type": "supply_shock",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-28T17:38:33.907791"
+      "fetched_at": "2026-12-29T15:42:31.165704"
     },
     {
       "id": "https://www.energy-storage.news/best-of-esn-premium-in-2026/",
@@ -82,7 +82,7 @@
       "date": "Wed, 23 Dec 2026 13:06:17 +0000",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-28T17:38:33.907794"
+      "fetched_at": "2026-12-29T15:42:31.165707"
     },
     {
       "id": "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/",
@@ -94,7 +94,7 @@
       "date": "Wed, 23 Dec 2026 11:01:45 -0500",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-28T17:38:33.907824"
+      "fetched_at": "2026-12-29T15:42:31.165735"
     },
     {
       "id": "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/",
@@ -106,7 +106,7 @@
       "date": "Wed, 23 Dec 2026 10:34:13 -0500",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-28T17:38:33.907827"
+      "fetched_at": "2026-12-29T15:42:31.165738"
     },
     {
       "id": "https://www.energy-storage.news/a-year-in-energy-storage-news-exclusive-guest-blogs-part-one-january-to-june-2026/",
@@ -118,7 +118,7 @@
       "date": "Wed, 23 Dec 2026 10:16:35 +0000",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-28T17:38:33.907801"
+      "fetched_at": "2026-12-29T15:42:31.165714"
     },
     {
       "id": "https://www.energy-storage.news/hithium-announces-new-bess-for-ldes-era-an-analysis-and-comparison/",
@@ -130,7 +130,7 @@
       "date": "Wed, 23 Dec 2026 10:08:44 +0000",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-28T17:38:33.907813"
+      "fetched_at": "2026-12-29T15:42:31.165723"
     },
     {
       "id": "https://www.energy-storage.news/indias-standalone-battery-storage-tenders-risk-a-race-to-the-bottom-on-tariffs-ieefa-says/",
@@ -142,7 +142,7 @@
       "date": "Wed, 23 Dec 2026 09:27:41 +0000",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-28T17:38:33.907817"
+      "fetched_at": "2026-12-29T15:42:31.165727"
     },
     {
       "id": "https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687/",
@@ -154,7 +154,7 @@
       "date": "Wed, 23 Dec 2026 07:50:43 -0500",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-28T17:38:33.907830"
+      "fetched_at": "2026-12-29T15:42:31.165741"
     },
     {
       "id": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
@@ -166,7 +166,7 @@
       "date": "Tue, 22 Dec 2026 23:26:38 +0000",
       "signal_type": "technical",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-28T17:38:33.907895"
+      "fetched_at": "2026-12-29T15:42:31.165812"
     },
     {
       "id": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
@@ -178,7 +178,7 @@
       "date": "Tue, 22 Dec 2026 23:14:44 +0000",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-28T17:38:33.907862"
+      "fetched_at": "2026-12-29T15:42:31.165775"
     },
     {
       "id": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
@@ -190,7 +190,7 @@
       "date": "Tue, 22 Dec 2026 22:30:19 +0000",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-28T17:38:33.907864"
+      "fetched_at": "2026-12-29T15:42:31.165778"
     },
     {
       "id": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
@@ -202,7 +202,7 @@
       "date": "Tue, 22 Dec 2026 15:22:25 +0000",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-28T17:38:33.907867"
+      "fetched_at": "2026-12-29T15:42:31.165781"
     },
     {
       "id": "https://www.utilitydive.com/news/transmission-spending-to-blame-for-20-of-retail-electricity-price-rise-lb/886599/",
@@ -214,7 +214,7 @@
       "date": "Tue, 22 Dec 2026 12:51:27 -0500",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-28T17:38:33.907833"
+      "fetched_at": "2026-12-29T15:42:31.165745"
     },
     {
       "id": "https://www.utilitydive.com/news/us-could-face-shortfall-of-critical-grid-equipment-by-2030-johns-hopkins-r/886594/",
@@ -226,7 +226,7 @@
       "date": "Tue, 22 Dec 2026 12:21:21 -0500",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-28T17:38:33.907836"
+      "fetched_at": "2026-12-29T15:42:31.165748"
     },
     {
       "id": "https://www.utilitydive.com/news/lightshift-dominion-virginia-ink-15-year-contract-for-29-mw-battery-system/886588/",
@@ -238,7 +238,7 @@
       "date": "Tue, 22 Dec 2026 11:48:45 -0500",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-28T17:38:33.907839"
+      "fetched_at": "2026-12-29T15:42:31.165751"
     },
     {
       "id": "https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468/",
@@ -250,7 +250,7 @@
       "date": "Tue, 22 Dec 2026 11:17:09 -0500",
       "signal_type": "regulatory",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-28T17:38:33.907842"
+      "fetched_at": "2026-12-29T15:42:31.165755"
     },
     {
       "id": "https://www.utilitydive.com/news/one-step-forward-two-steps-back-faster-permitting-with-no-hardware-doesn/886011/",
@@ -262,7 +262,7 @@
       "date": "Tue, 22 Dec 2026 09:32:44 -0500",
       "signal_type": "regulatory",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-28T17:38:33.907845"
+      "fetched_at": "2026-12-29T15:42:31.165758"
     },
     {
       "id": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
@@ -274,7 +274,7 @@
       "date": "Tue, 22 Dec 2026 03:49:39 +0000",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-28T17:38:33.907869"
+      "fetched_at": "2026-12-29T15:42:31.165784"
     },
     {
       "id": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
@@ -286,7 +286,7 @@
       "date": "Thu, 24 Dec 2026 13:35:32 +0000",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-28T17:38:33.907884"
+      "fetched_at": "2026-12-29T15:42:31.165801"
     },
     {
       "id": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
@@ -298,7 +298,7 @@
       "date": "Thu, 24 Dec 2026 12:00:10 +0000",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-28T17:38:33.907851"
+      "fetched_at": "2026-12-29T15:42:31.165764"
     },
     {
       "id": "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777/",
@@ -310,7 +310,7 @@
       "date": "Thu, 24 Dec 2026 09:52:44 -0500",
       "signal_type": "regulatory",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-28T17:38:33.907820"
+      "fetched_at": "2026-12-29T15:42:31.165731"
     },
     {
       "id": "https://www.energy-storage.news/year-in-review-twaice-on-the-bess-industrys-shifting-approach-to-battery-analytics/",
@@ -322,7 +322,7 @@
       "date": "Thu, 24 Dec 2026 07:09:39 +0000",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-28T17:38:33.907482"
+      "fetched_at": "2026-12-29T15:42:31.165460"
     },
     {
       "id": "https://www.energy-storage.news/a-year-in-energy-storage-news-exclusive-guest-blogs-part-two-july-to-december/",
@@ -334,7 +334,7 @@
       "date": "Thu, 24 Dec 2026 06:58:15 +0000",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-28T17:38:33.907775"
+      "fetched_at": "2026-12-29T15:42:31.165687"
     },
     {
       "id": "https://www.energy-storage.news/hithium-and-rept-battero-sign-bess-deals-in-thailand-and-japan/",
@@ -346,7 +346,7 @@
       "date": "Thu, 24 Dec 2026 06:07:40 +0000",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-28T17:38:33.907781"
+      "fetched_at": "2026-12-29T15:42:31.165693"
     },
     {
       "id": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/",
@@ -358,7 +358,7 @@
       "date": "Thu, 24 Dec 2026 01:34:58 +0000",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-28T17:38:33.907887"
+      "fetched_at": "2026-12-29T15:42:31.165804"
     },
     {
       "id": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
@@ -370,7 +370,7 @@
       "date": "Sun, 27 Dec 2026 21:16:14 +0000",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-28T17:38:33.907877"
+      "fetched_at": "2026-12-29T15:42:31.165793"
     },
     {
       "id": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/",
@@ -382,7 +382,7 @@
       "date": "Sun, 27 Dec 2026 20:55:45 +0000",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-28T17:38:33.907879"
+      "fetched_at": "2026-12-29T15:42:31.165796"
     },
     {
       "id": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
@@ -394,7 +394,7 @@
       "date": "Sun, 20 Dec 2026 23:40:59 +0000",
       "signal_type": "technical",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-28T17:38:33.907898"
+      "fetched_at": "2026-12-29T15:42:31.165815"
     },
     {
       "id": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
@@ -406,7 +406,7 @@
       "date": "Sun, 20 Dec 2026 14:24:25 +0000",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-28T17:38:33.907900"
+      "fetched_at": "2026-12-29T15:42:31.165817"
     },
     {
       "id": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
@@ -418,7 +418,7 @@
       "date": "Sat, 26 Dec 2026 16:07:23 +0000",
       "signal_type": "technical",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-28T17:38:33.907882"
+      "fetched_at": "2026-12-29T15:42:31.165798"
     },
     {
       "id": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
@@ -430,7 +430,7 @@
       "date": "Mon, 21 Dec 2026 19:11:18 +0000",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-28T17:38:33.907872"
+      "fetched_at": "2026-12-29T15:42:31.165788"
     },
     {
       "id": "https://www.utilitydive.com/news/washington-state-passes-heat-pump-forward-commercial-energy-code/886298/",
@@ -442,7 +442,7 @@
       "date": "Mon, 21 Dec 2026 12:23:47 -0500",
       "signal_type": "news",
       "relevance_score": 5.0,
-      "fetched_at": "2026-12-28T17:38:33.907848"
+      "fetched_at": "2026-12-29T15:42:31.165761"
     },
     {
       "id": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
@@ -454,7 +454,7 @@
       "date": "Fri, 18 Dec 2026 22:46:37 +0000",
       "signal_type": "technical",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-28T17:38:33.907902"
+      "fetched_at": "2026-12-29T15:42:31.165820"
     },
     {
       "id": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
@@ -466,7 +466,7 @@
       "date": "Fri, 18 Dec 2026 21:06:44 +0000",
       "signal_type": "news",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-28T17:38:33.907875"
+      "fetched_at": "2026-12-29T15:42:31.165790"
     },
     {
       "id": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
@@ -478,9 +478,9 @@
       "date": "Fri, 18 Dec 2026 02:17:01 +0000",
       "signal_type": "technical",
       "relevance_score": 6.0,
-      "fetched_at": "2026-12-28T17:38:33.907905"
+      "fetched_at": "2026-12-29T15:42:31.165823"
     }
   ],
   "regulations": [],
-  "last_update": "2026-12-28T17:38:34.449451"
+  "last_update": "2026-12-29T15:42:31.494072"
 }
